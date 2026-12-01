@@ -44,11 +44,17 @@ ul {
   padding: 0;
 }
  
-h1,
+/*h1,
 h2,
 h3 {
   line-height: 1.2;
   margin: 2 0 1rem;
+}*/
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 1rem;
 }
 .title-section{
   margin-top: 10%;
@@ -167,7 +173,6 @@ nav a:hover::after {
   min-height: calc(60vh - var(--nav-height));
   max-width: none;
   margin: 0;
-  /* El texto se alinea con el resto de secciones */
   padding: 4.5rem max(1.5rem, calc((100% - var(--max-width)) / 2 + 1.5rem));
   overflow: hidden;
 }
@@ -229,13 +234,21 @@ nav a:hover::after {
 }
 /*  Sobre mí */
  
-.about-me {
+/*.about-me {
   display: grid;
   grid-template-columns: 320px 1fr;
   gap: 2.5rem;
   align-items: start;
   margin: 10% 300px 0;
   
+}*/
+.about-me {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+  width: min(100% - 3rem, var(--max-width));
+  margin: 10% auto 0;
 }
  
 .about-me > img {
@@ -284,13 +297,20 @@ nav a:hover::after {
  
 /* ---------- Habilidades ---------- */
  
-.tools {
+/*.tools {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
   margin: 2rem 20px 0;
   box-sizing: border-box;
 
+}*/
+.tools {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 2rem 0 0;
+  box-sizing: border-box;
 }
 .tools h3 {
   display: flex;
@@ -311,11 +331,15 @@ nav a:hover::after {
   background: var(--border);
 }
 .skills {
+  width: min(100% - 3rem, var(--max-width));
+  margin: 0 auto;
+}
+/*.skills {
   display: flex;
   flex-direction: column;  
   gap: 0.6rem;
   margin-left: 300px;
-}
+}*/
 
 .card-row {
   display: flex;
@@ -359,37 +383,57 @@ nav a:hover::after {
 }
 
 /* ---------- Proyectos ---------- */
-.projects {
+/*.projects {
   margin: 0 300px 6rem 300px;   
+}*/
+.projects {
+  width: min(100% - 3rem, var(--max-width));
+  margin: 0 auto 6rem;
 }
 
 .projects .title-section {
   margin-left: 5px;            
 }
 
-.project-grid {
+/*.project-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
   align-items: stretch;         
+}*/
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  align-items: stretch;
 }
 
-.project-card {
+
+/*.project-card {
   display: flex;
   flex-direction: column;
-}
+}*/
 
 .project-footer {
   margin-top: auto;             
   padding-top: 1.25rem;
 }
-.project-card {
+/*.project-card {
   padding: 1.75rem;
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   transition: border-color 0.2s;
   
+}*/
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.2s;
 }
  
 .project-card:hover {
@@ -405,13 +449,22 @@ nav a:hover::after {
   max-width: 70ch;
 }
  
-.project-footer {
+/*.project-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
   margin-top: 1.25rem;
+}*/
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
 }
  
 .use-tools {
@@ -428,6 +481,7 @@ nav a:hover::after {
   color: var(--text-soft);
   font-size: 0.85rem;
   font-weight: 600;
+  border-color: var(--accent);
 }
  
 .project-link {
@@ -442,13 +496,24 @@ nav a:hover::after {
  
 /*  Footer / Contacto  */
  
-.footer {
+/*.footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 1.5rem;
   padding: 2.5rem 1.5rem;
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  scroll-margin-top: var(--nav-height);
+}*/
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 2.5rem max(1.5rem, calc((100% - var(--max-width)) / 2 + 1.5rem));
   background: var(--card);
   border-top: 1px solid var(--border);
   scroll-margin-top: var(--nav-height);
@@ -502,86 +567,109 @@ nav a:hover::after {
  
 /* Responsive */
  
+/* ---------- Tablet ---------- */
 @media (max-width: 900px) {
-  .navbar > p {
-    display: none;
-  }
-}
- 
-@media (max-width: 760px) {
-  main > section {
-    padding: 3rem 1.25rem;
+  .navbar {
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
   }
 
+  .navlist {
+    gap: 1rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-block: 3rem;
+  }
+
+  .about-me {
+    grid-template-columns: 220px 1fr;
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .title-section {
+    margin-top: 4rem;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 600px) {
   .navbar {
     flex-wrap: wrap;
     gap: 0.5rem 1rem;
+    padding: 0.5rem 1rem;
   }
- 
+
+  .navbar > p {
+    display: none;
+  }
+
   .logo {
     margin-right: auto;
   }
- 
+
   .navlist {
     order: 3;
     width: 100%;
     margin-left: 0;
-    gap: 1rem;
-    overflow-x: auto;
-    padding-bottom: 0.25rem;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.85rem;
   }
- 
-  .navlist a {
-    white-space: nowrap;
-  }
- 
-  :root {
-    --nav-height: 104px;
-  }
- 
+
   .hero {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "intro"
-      "cv"
-      "image";
-    min-height: auto;
+    padding: 2.5rem 1.5rem;
   }
- 
-  .hero-introduction {
-    align-self: start;
-  }
- 
+
   .about-me {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
   }
- 
+
   .about-me > img {
-    max-width: 260px;
+    max-width: 280px;
+    margin: 0 auto;
   }
- 
+
+  .about-inf {
+    grid-template-columns: 1fr;
+  }
+
+  .title-section {
+    margin-top: 3rem;
+  }
+
+  .card {
+    width: 5.5rem;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 1.25rem;
+  }
+
+  .project-card h3 {
+    font-size: 1.15rem;
+  }
+
   .footer {
     flex-direction: column;
     align-items: flex-start;
+    padding: 2rem 1.5rem;
   }
- 
+
   .footer-contact {
     justify-content: flex-start;
-  }
-}
- 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
- 
-  * {
-    transition: none !important;
-  }
-}
-@media (min-width: 1100px) {
-  .footer {
-    padding-inline: calc((100% - var(--max-width)) / 2 + 1.5rem);
   }
 }
  
