@@ -10,6 +10,7 @@
     <meta name="author" content="María Barragán" />
     <title>María Barragán | Desarrolladora web y Ciberseguridad</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="interactions.js" defer></script>
   </head>
   <body>
     <header>
@@ -62,14 +63,10 @@
         <div>
           <h2>Conóceme</h2>
           <p>
-            Soy María, desarrolladora web en formación y estudiante del máster
-            en Ciberseguridad. Me encanta aprender, afrontar nuevos retos y
-            trabajar en proyectos que me permitan seguir creciendo
-            profesionalmente.
+          Soy María, desarrolladora web en formación y estudiante de un máster en Ciberseguridad. Me gusta seguir aprendiendo, descubrir nuevas herramientas y poner en práctica lo que voy estudiando. Disfruto trabajando en proyectos que me plantean nuevos retos y me permiten ir mejorando poco a poco.
           </p>
           <p>
-            Mi objetivo es combinar el desarrollo web con la seguridad para
-            crear soluciones robustas, eficientes y seguras.
+            Me interesa especialmente el desarrollo frontend y la seguridad informática. Disfruto creando interfaces web y cuidando los detalles visuales, pero también me interesa entender cómo funcionan las aplicaciones por dentro y qué se puede hacer para protegerlas frente a posibles vulnerabilidades.
           </p>
         </div>
 
@@ -93,59 +90,84 @@
       </section>
 
       <section class="skills" id="habilidades">
-        <h2>Habilidades</h2>
+        <h2 class="title-section">Habilidades</h2>
         <div class="tools">
+          <h3>Frontend</h3>
+          <div class="card-row">
 
           <figure class="card">
           <img src="html.webp" alt="Logo de html">
           <figcaption>HTML5</figcaption>
           </figure>
 
-          <figure class="card">
+           <figure class="card">
           <img src="css.webp" alt="Logo de css">
           <figcaption>CSS</figcaption>
           </figure>
 
-          <figure class="card">
+            <figure class="card">
           <img src="js.webp" alt="Logo de JS">
           <figcaption>JavaScript</figcaption>
           </figure>
+          </div>
 
-          <figure class="card">
+          <h3>Backend</h3>
+          <div class="card-row">
+
+           <figure class="card">
           <img src="php.webp" alt="Logo php">
           <figcaption>PHP</figcaption>
           </figure>
 
-          <figure class="card">
+             <figure class="card">
           <img src="SQL.webp" alt="Logo de SQL">
           <figcaption>MySQL/PHPMyAdmin</figcaption>
           </figure>
 
-          <figure class="card">
+            <figure class="card">
           <img src="java.webp" alt="Logo de Java">
           <figcaption>Java</figcaption>
           </figure>
 
-          <figure class="card">
+                <figure class="card">
           <img src="python.webp" alt="Logo de python">
           <figcaption>Python</figcaption>
           </figure>
+          </div>
+          <h3>Herramientas</h3>  
+          <div class="card-row"> 
 
           <figure class="card">
           <img src="linux.webp" alt="Logo de Linux">
           <figcaption>Linux/Ubuntu (virtualBox)</figcaption>
           </figure>
 
+          <figure class="card">
+          <img src="github.webp" alt="Logo de GitHub">
+          <figcaption>GitHub</figcaption>
+          </figure>
+
+          <figure class="card">
+          <img src="VS-Code.webp" alt="Logo de Linux">
+          <figcaption>VS Code</figcaption>
+          </figure>
+
+             <figure class="card">
+          <img src="IntelliJ.webp" alt="Logo de Linux">
+          <figcaption>IntelliJ</figcaption>
+          </figure>         
+
          <figure class="card">
           <img src="ciberseguridad.webp" alt="Logo de Seguridad">
           <figcaption>Ciberseguridad (En formación)</figcaption>
           </figure>
+          </div>   
         </div>
       </section>
 
    <section class="projects" id="proyectos">
-  <h2>Proyectos</h2>
-
+  <h2 class="title-section">Proyectos</h2>
+ <div class="project-grid">
   <article class="project-card">
     <h3>UDR - Unidad Diagnóstica Rural</h3>
     <p>Proyecto FP: plataforma web y base de datos para una unidad diagnóstica móvil en zonas rurales. Gestión de citas, rutas y especialistas.</p>
@@ -168,12 +190,96 @@
       </a>
     </div>
   </article>
+  <article class="project-card">
+    <h3>Proyecto-2-Katas-JavaScript</h3>
+    <p>Resolución de diferentes ejercicios prácticos (Katas) utilizando JavaScript, poniendo en práctica la lógica de programación, el uso de funciones, arrays, condicionales y bucles para mejorar mis habilidades de desarrollo.</p>
+
+    <div class="project-footer">
+      <ul class="use-tools">
+        <li>JavaScript</li>
+      </ul>
+
+      <a class="project-link"
+         href="https://github.com/Mariabarragan-Dev/Proyecto-2-Katas-JavaScript"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Ver el proyecto UDR en GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/>
+        </svg>
+      </a>
+    </div>
+    </article>
+      <article class="project-card">
+    <h3>Viajes-Delmiro</h3>
+    <p>Desarrollo de una página web de viajes utilizando HTML y CSS, creando una estructura visual atractiva y organizada para mostrar destinos turísticos y ofrecer información sobre diferentes experiencias de viaje. Proyecto enfocado en practicar el diseño web y la maquetación.</p>
+
+    <div class="project-footer">
+      <ul class="use-tools">
+        <li>HTML</li>
+        <li>CSS</li>
+      </ul>
+
+      <a class="project-link"
+         href="https://github.com/Mariabarragan-Dev/Viajes-Delmiro"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Ver el proyecto UDR en GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/>
+        </svg>
+      </a>
+    </div>
+  </article>
+        <article class="project-card">
+    <h3>Proyecto-3-Katas-Python</h3>
+    <p>Resolución de diferentes ejercicios prácticos (Katas) utilizando Python, trabajando la lógica de programación y poniendo en práctica conceptos como variables, funciones, estructuras condicionales, bucles y listas para desarrollar y mejorar mis habilidades de programación.</p>
+
+    <div class="project-footer">
+      <ul class="use-tools">
+        <li>Python</li>
+       
+      </ul>
+
+      <a class="project-link"
+         href="https://github.com/Mariabarragan-Dev/Proyecto-3-Katas-Python"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Ver el proyecto UDR en GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/>
+        </svg>
+      </a>
+    </div>
+    </div>
+  </article>
+
 </section>
 
-      <section class="contact" id="contacto">
-        <h2>Contacto</h2>
-      </section>
+      
     </main>
+<footer class="footer" id="contacto">
+  <div class="footer-message">
+    <h2>Abierta a nuevas oportunidades</h2>
+    <p>Si buscas a alguien con ganas de aprender y seguir desarrollándose en el sector, puedes contactar conmigo.</p>
+  </div>
+
+  <ul class="footer-contact">
+    <li><a href="mailto:m.barragan.estevez@gmail.com">m.barragan.estevez@gmail.com</a></li>
+    <li>Asturias, España</li>
+    <li>
+      <a href="https://github.com/Mariabarragan-Dev"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Mi perfil de GitHub">
+        <img src="github.webp" alt="" />
+      </a>
+    </li>
+    <li>
+      <a href="https://www.linkedin.com/in/maria-barragan-estevez-8229733b3/"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Mi perfil de LinkedIn">
+        <img src="linkedin.webp" alt="" />
+      </a>
+    </li>
+  </ul>
+</footer>
   </body>
 </html>
 
